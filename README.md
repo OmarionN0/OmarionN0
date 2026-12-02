@@ -1,4 +1,4 @@
-### Hi, I'm Omarion (Bob) 👋
+### Hi, I'm Omarion 
 
 Computer Science student at **Mississippi State University** (May 2027). I build backend systems, payment integrations, and APIs, and I've done HPC research on TACC's Frontera supercomputer (presented at **SC24**).
 
